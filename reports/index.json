@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261214-211452-ujs3",
+      "title": "Nico Da Illustrious",
+      "commanders": [
+        "Nico Da Illustrious"
+      ],
+      "guild": {
+        "id": "736AD204-0213-E911-81AA-A77AA130EAB8",
+        "name": "Nic At Night In",
+        "tag": "EBG"
+      },
+      "dateStart": "2026-12-15T03:14:52.000Z",
+      "dateEnd": "2026-12-15T04:02:53.290Z",
+      "dateLabel": "12/14/2026, 9:14:52 PM - 12/14/2026, 10:02:53 PM",
+      "url": "https://hintonnicholas89-star.github.io/EBG/?report=20261214-211452-ujs3",
+      "publishedBy": "hintonnicholas89-star",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 49,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 32,
+        "avgEnemySize": 41
+      }
+    },
+    {
       "id": "20261209-211621-2l1e",
       "title": "Nico Da Illustrious",
       "commanders": [
